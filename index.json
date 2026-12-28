@@ -97653,9 +97653,9 @@
           "alt": "",
           "caption": null,
           "credit": null,
-          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The quill and inkwell retain their paper ground. A transparent edge excludes the adjacent printed heading. The page credit covers the photograph.",
+          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The quill and inkwell are isolated from the heading and scanned paper using the printed ink density. The page credit refers to the photograph.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 19,
             "crop_pixels": [
               16,
@@ -97665,12 +97665,12 @@
             ],
             "output_dimensions": [
               361,
-              745
+              755
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "png_encoding": "RGBA PNG with the original sRGB ICC profile (object 11). Only the margin adjoining printed type is masked.",
+            "png_encoding": "RGBA PNG using the original sRGB profile (PDF object 11). Paper is transparent, including inside the ink outlines.",
             "clip_polygon_pixels": [
               [
                 0,
@@ -97696,7 +97696,17 @@
                 0,
                 744
               ]
-            ]
+            ],
+            "source_dimensions": [
+              2584,
+              3299
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 1.0136404971203394,
+            "alpha_extraction": "Exclude adjacent type using the source crop polygon. Invert the grayscale levels from 23% to 75% to form a continuous opacity mask. Limit edge intensity to 23% to remove the light paper fringe before vertical resampling."
           },
           "verification": {
             "complete_decoders": [
@@ -97708,7 +97718,8 @@
             "container": "RGBA PNG",
             "visual_against_pdf": "verified_by_ai",
             "overlay_audit": "verified_by_ai",
-            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+            "transparency": "Checked on white, light grey and dark grey, including the openings in the printed strokes."
           }
         },
         {
@@ -97720,9 +97731,9 @@
           "alt": "David Miller’s signature.",
           "caption": null,
           "credit": null,
-          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The autograph is separate from the typed sign-off. The transparent lower edge omits adjacent type while preserving the descending pen stroke. The page credit covers the photograph.",
+          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The handwritten signature is isolated from the scanned paper and the typed sign-off. The descending stroke ends where it meets the printed name. The page credit refers to the photograph.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 19,
             "crop_pixels": [
               1232,
@@ -97732,12 +97743,12 @@
             ],
             "output_dimensions": [
               504,
-              191
+              194
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "png_encoding": "RGBA PNG with the original sRGB ICC profile (object 11). Only the margin adjoining printed type is masked.",
+            "png_encoding": "RGBA PNG using the original sRGB profile (PDF object 11). Paper is transparent, including inside the ink outlines.",
             "clip_polygon_pixels": [
               [
                 0,
@@ -97749,14 +97760,6 @@
               ],
               [
                 503,
-                190
-              ],
-              [
-                297,
-                190
-              ],
-              [
-                285,
                 190
               ],
               [
@@ -97775,7 +97778,17 @@
                 0,
                 174
               ]
-            ]
+            ],
+            "source_dimensions": [
+              2584,
+              3299
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 1.0136404971203394,
+            "alpha_extraction": "Exclude adjacent type using the source crop polygon. Invert the grayscale levels from 10% to 73% to form a continuous opacity mask. Limit edge intensity to 10% to remove the light paper fringe before vertical resampling."
           },
           "verification": {
             "complete_decoders": [
@@ -97787,7 +97800,8 @@
             "container": "RGBA PNG",
             "visual_against_pdf": "verified_by_ai",
             "overlay_audit": "verified_by_ai",
-            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)",
+            "transparency": "Checked on white, light grey and dark grey, including the openings in the printed strokes."
           }
         },
         {
@@ -97801,7 +97815,7 @@
           "credit": "© Adobe Stock Images",
           "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The bird and branch are cropped below the signature and text. The pale transition at the left is part of the scan.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 19,
             "crop_pixels": [
               1216,
@@ -97811,12 +97825,21 @@
             ],
             "output_dimensions": [
               1368,
-              846
+              858
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2584,
+              3299
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 1.0136404971203394
           },
           "verification": {
             "complete_decoders": [
@@ -97885,9 +97908,9 @@
           "alt": "A laden donkey on a rocky mountain trail.",
           "caption": null,
           "credit": "© Adobe Stock Images",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 5 has one flattened sRGB scan (object 27) and invisible text, with no recoverable separate artwork or overlay. The mountain scene excludes the inner binding, outer scan margins and foot of the page. The printed light and shadow are retained.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 5 has one flattened sRGB scan (object 27) with no text layer or separable overlays. The mountain scene excludes the inner binding, outer scan margins and foot of the page. The printed light and shadow are retained.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 27,
             "crop_pixels": [
               160,
@@ -97897,12 +97920,21 @@
             ],
             "output_dimensions": [
               2368,
-              3234
+              3117
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2528,
+              3394
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9639155603313806
           },
           "verification": {
             "complete_decoders": [
@@ -97926,9 +97958,9 @@
           "alt": "The sun low behind a group of farm buildings and silos.",
           "caption": null,
           "credit": "© Photography by Laurel",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 7 has one flattened sRGB scan (object 35) and invisible text, with no recoverable separate artwork or overlay. The unobstructed landscape below the closing text excludes the folio and margins. Subtle shading at the binding remains in the scan.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 7 has one flattened sRGB scan (object 35) and invisible text, with no recoverable separate artwork or overlay. The unobstructed landscape below the closing text excludes the scanned page edges. Subtle shading at the binding remains in the scan.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 35,
             "crop_pixels": [
               16,
@@ -97938,12 +97970,21 @@
             ],
             "output_dimensions": [
               2328,
-              1368
+              1317
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2344,
+              3152
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9623768289041504
           },
           "verification": {
             "complete_decoders": [
@@ -98012,9 +98053,9 @@
           "alt": "A tree covered in pink blossoms in a grassy field.",
           "caption": null,
           "credit": "© Brimming Focus Photography",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 8 has one flattened sRGB scan (object 39) and invisible text, with no recoverable separate artwork or overlay. The full-page photograph facing the article is cropped inside the page edges. Binding shade along the right is inseparable from the scan.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 8 has one flattened sRGB scan (object 39) with no text layer or separable overlays. The full-page photograph facing the article is cropped inside the page edges. Binding shade along the right is inseparable from the scan.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 39,
             "crop_pixels": [
               16,
@@ -98024,12 +98065,21 @@
             ],
             "output_dimensions": [
               2412,
-              3082
+              3021
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2428,
+              3206
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9800741257201571
           },
           "verification": {
             "complete_decoders": [
@@ -98098,9 +98148,9 @@
           "alt": "Two hands clasped against a softly blurred background.",
           "caption": null,
           "credit": "© Brimming Focus Photography",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 10 has one flattened sRGB scan (object 48) and invisible text, with no recoverable separate artwork or overlay. The wide photograph above the youth heading excludes the section label and title. Its soft background is retained.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 10 has one flattened sRGB scan (object 48) and invisible text, with no recoverable separate artwork or overlay. The crop between the youth section label and the title retains the clasped hands and excludes both lines of type. Its soft background is retained.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 48,
             "crop_pixels": [
               16,
@@ -98110,12 +98160,21 @@
             ],
             "output_dimensions": [
               2676,
-              747
+              732
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2700,
+              3565
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9801171520501609
           },
           "verification": {
             "complete_decoders": [
@@ -98141,7 +98200,7 @@
           "credit": "© Moment to Memory",
           "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 12 has one flattened sRGB scan (object 56) and invisible text, with no recoverable separate artwork or overlay. The crop avoids the adjacent columns and footer. The pale transition at the right is baked into the photograph.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 56,
             "crop_pixels": [
               16,
@@ -98151,12 +98210,21 @@
             ],
             "output_dimensions": [
               1168,
-              1396
+              1359
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2416,
+              3212
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9734085414987913
           },
           "verification": {
             "complete_decoders": [
@@ -98182,7 +98250,7 @@
           "credit": "© Nathan Leinbach",
           "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 13 has one flattened sRGB scan (object 60) and invisible text, with no recoverable separate artwork or overlay. The crop below the closing text preserves the bloom and bud. The light upper transition is part of the only raster.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 60,
             "crop_pixels": [
               128,
@@ -98192,12 +98260,21 @@
             ],
             "output_dimensions": [
               2436,
-              2138
+              2108
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2564,
+              3365
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9860676514290709
           },
           "verification": {
             "complete_decoders": [
@@ -98221,7 +98298,7 @@
         "text_against_pdf": "verified_by_ai",
         "formatting_against_pdf": "verified_by_ai",
         "images_against_pdf": "verified_by_ai",
-        "inventory_note": "The italic sermon note, seven internal headings, lists and closing text are retained. The photographs appear in reading order on pages 10, 12 and 13."
+        "inventory_note": "The italic sermon note, seven main headings, three subheadings, lists and closing text are retained. The photographs appear in reading order on pages 10, 12 and 13."
       }
     },
     {
@@ -98268,7 +98345,7 @@
           "credit": null,
           "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 18 has one flattened sRGB scan (object 81) and invisible text, with no recoverable separate artwork or overlay. The open-book illustration retains its printed red and cream ground. The section label, title and byline are excluded.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 81,
             "crop_pixels": [
               176,
@@ -98278,12 +98355,21 @@
             ],
             "output_dimensions": [
               1312,
-              552
+              551
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2516,
+              3264
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9975490196078431
           },
           "verification": {
             "complete_decoders": [
@@ -98307,9 +98393,9 @@
           "alt": "Heart-shaped cookies with pink and white icing and sprinkles.",
           "caption": null,
           "credit": "© Adobe Stock Images",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 19 has one flattened sRGB scan (object 85) and invisible text, with no recoverable separate artwork or overlay. The lower field of cookies omits all story type and the footer. The pale printed edge is retained.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 19 has one flattened sRGB scan (object 85) and invisible text, with no recoverable separate artwork or overlay. The crop below the story retains the cookies and excludes all article text. The pale printed edge is retained.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 85,
             "crop_pixels": [
               80,
@@ -98319,12 +98405,21 @@
             ],
             "output_dimensions": [
               2472,
-              1356
+              1331
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2552,
+              3364
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9817444219066938
           },
           "verification": {
             "complete_decoders": [
@@ -98398,7 +98493,7 @@
           "credit": "© Brimming Focus Photography",
           "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 20 has one flattened sRGB scan (object 89) and invisible text, with no recoverable separate artwork or overlay. The unobstructed photograph is cropped below the introduction. The printed edge shading and soft upper transition cannot be separated.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 89,
             "crop_pixels": [
               16,
@@ -98408,12 +98503,21 @@
             ],
             "output_dimensions": [
               2520,
-              2286
+              2222
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2544,
+              3387
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9720210493409055
           },
           "verification": {
             "complete_decoders": [
@@ -98439,7 +98543,7 @@
           "credit": "© Brimming Focus Photography",
           "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 22 has one flattened sRGB scan (object 97) and invisible text, with no recoverable separate artwork or overlay. The crop isolates the photograph from the surrounding article columns and page furniture. The original shading is retained.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 97,
             "crop_pixels": [
               240,
@@ -98449,12 +98553,21 @@
             ],
             "output_dimensions": [
               972,
-              1164
+              1151
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2468,
+              3230
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9888180659260608
           },
           "verification": {
             "complete_decoders": [
@@ -98525,9 +98638,9 @@
           "alt": "One burning candle held at an angle to the flame of another.",
           "caption": null,
           "credit": "© Adobe Stock Images",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 23 has one flattened sRGB scan (object 101) and invisible text, with no recoverable separate artwork or overlay. Both flames are retained below the article text. The crop omits the margins and footer. Faint paper show-through in the flame is inseparable.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 23 has one flattened sRGB scan (object 101) and invisible text, with no recoverable separate artwork or overlay. Both flames are retained below the article text. The crop excludes the page edges. Faint paper show-through in the flame is inseparable.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 101,
             "crop_pixels": [
               192,
@@ -98537,12 +98650,21 @@
             ],
             "output_dimensions": [
               2220,
-              1548
+              1530
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2412,
+              3159
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.988101223395341
           },
           "verification": {
             "complete_decoders": [
@@ -98610,9 +98732,9 @@
           "alt": "A seated figure silhouetted beside sunlit water.",
           "caption": null,
           "credit": "© Brimming Focus Photography",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 27 has one flattened sRGB scan (object 118) and invisible text, with no recoverable separate artwork or overlay. One photograph spans pages 26–27. The poem and corner rules are baked into the spread. The unobstructed page 27 crop retains the seated figure and reflected light, omitting the text-bearing left page and outer rules. The binding light remains.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 27 has one flattened sRGB scan (object 118) with no text layer or separable overlays. One photograph spans pages 26–27. The poem and corner rules are baked into the spread. The unobstructed page 27 crop retains the seated figure and reflected light, omitting the text-bearing left page and outer rules. The binding light remains.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 118,
             "crop_pixels": [
               16,
@@ -98622,12 +98744,21 @@
             ],
             "output_dimensions": [
               2304,
-              3386
+              3352
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2680,
+              3503
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9900757334049806
           },
           "verification": {
             "complete_decoders": [
@@ -98702,9 +98833,9 @@
           "alt": "A pink and white blossom resting on smooth dark stones.",
           "caption": null,
           "credit": "© Adobe Stock Images",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 28 has one flattened sRGB scan (object 122) and invisible text, with no recoverable separate artwork or overlay. The lower photograph omits the lesson text and page furniture. The faint band of binding light on the right is part of the scan.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 28 has one flattened sRGB scan (object 122) and invisible text, with no recoverable separate artwork or overlay. The lower photograph excludes the lesson text. The faint band of binding light on the right is part of the scan.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 122,
             "crop_pixels": [
               0,
@@ -98714,12 +98845,21 @@
             ],
             "output_dimensions": [
               2452,
-              1306
+              1329
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2452,
+              3397
+            ],
+            "placed_page_dimensions_points": [
+              598,
+              843
+            ],
+            "vertical_scale_to_pdf_placement": 1.0175395760374835
           },
           "verification": {
             "complete_decoders": [
@@ -98743,9 +98883,9 @@
           "alt": "Small blue-violet flowers among green leaves.",
           "caption": null,
           "credit": "© Photography by Laurel",
-          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 31 has one flattened sRGB scan (object 134) and invisible text, with no recoverable separate artwork or overlay. The flowers below the closing text retain a slight printed fade at the top. The crop excludes type and the footer.",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 31 has one flattened sRGB scan (object 134) and invisible text, with no recoverable separate artwork or overlay. The flowers below the closing text retain a slight printed fade at the top. The crop excludes the type and the surface visible beneath the scanned page.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 134,
             "crop_pixels": [
               240,
@@ -98755,12 +98895,21 @@
             ],
             "output_dimensions": [
               2420,
-              1336
+              1371
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2660,
+              3655
+            ],
+            "placed_page_dimensions_points": [
+              598,
+              843
+            ],
+            "vertical_scale_to_pdf_placement": 1.0259368894948506
           },
           "verification": {
             "complete_decoders": [
@@ -98832,7 +98981,7 @@
           "credit": null,
           "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 33 has one flattened sRGB scan (object 143) and invisible text, with no recoverable separate artwork or overlay. The name within the portrait is intrinsic to the only raster. The separate caption below is recorded as text.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 143,
             "crop_pixels": [
               224,
@@ -98842,12 +98991,21 @@
             ],
             "output_dimensions": [
               800,
-              896
+              867
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2748,
+              3676
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9674198297382065
           },
           "verification": {
             "complete_decoders": [
@@ -98873,7 +99031,7 @@
           "credit": null,
           "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 34 has one flattened sRGB scan (object 147) and invisible text, with no recoverable separate artwork or overlay. The separate caption and adjacent biography are omitted from the crop. The page-level photography credit does not identify the portrait creator.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 147,
             "crop_pixels": [
               1808,
@@ -98883,12 +99041,21 @@
             ],
             "output_dimensions": [
               640,
-              972
+              953
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2728,
+              3600
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9806535947712418
           },
           "verification": {
             "complete_decoders": [
@@ -98914,7 +99081,7 @@
           "credit": "© Brimming Focus Photography",
           "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 34 has one flattened sRGB scan (object 147) and invisible text, with no recoverable separate artwork or overlay. The crop below the biography excludes the article text and margins. Page 34 also has a portrait. The masthead lists the page without specifying which image it credits.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 147,
             "crop_pixels": [
               48,
@@ -98924,12 +99091,21 @@
             ],
             "output_dimensions": [
               2664,
-              1086
+              1065
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2728,
+              3600
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9806535947712418
           },
           "verification": {
             "complete_decoders": [
@@ -98955,7 +99131,7 @@
           "credit": "Isaac Watts, 1707\nRobert Lowry, 1867",
           "rights_note": "The score names the writer and composer. No separate licence is stated. PDF page 35 has one flattened sRGB scan (object 151) and invisible text, with no recoverable separate artwork or overlay. The complete printed music block retains its CALL TO WORSHIP heading, Scripture, title, tune, credits, words and five staff systems. Only surrounding margins are removed. The credits are those printed with the music.",
           "transformation": {
-            "method": "native crop of the scanned page, with no resampling or retouching",
+            "method": "Crop at native scan coordinates, then apply vertical Lanczos resampling to match the PDF placement. Width and orientation are unchanged.",
             "source_object": 151,
             "crop_pixels": [
               208,
@@ -98965,12 +99141,21 @@
             ],
             "output_dimensions": [
               2224,
-              3472
+              3342
             ],
             "rotation_degrees": 0,
             "flip": null,
             "color_encoding": "sRGB",
-            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density.",
+            "source_dimensions": [
+              2708,
+              3641
+            ],
+            "placed_page_dimensions_points": [
+              612,
+              792
+            ],
+            "vertical_scale_to_pdf_placement": 0.9625022214323796
           },
           "verification": {
             "complete_decoders": [
