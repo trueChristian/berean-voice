@@ -97610,6 +97610,1392 @@
       ],
       "issue_id": "9ceb8019-37ee-4c66-8a99-6df0470c2490",
       "sequence": 12
+    },
+    {
+      "id": "0d9615c5-58f3-4d75-b5d2-9cc2b51aa099",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 1,
+      "language": "en",
+      "title": "From the Editor",
+      "subtitle": null,
+      "section": "From the Editor",
+      "byline": {
+        "raw": "David Miller\nfor the Editorial Team",
+        "authors": [
+          {
+            "name": "David Miller",
+            "role": "for the Editorial Team"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 3,
+        "end": 3
+      },
+      "categories": {
+        "primary": "9e94ac9c-a808-540e-9c71-be0d8731d5a1",
+        "additional": []
+      },
+      "topics": [
+        "6a3e7d22-888c-5e67-b5bc-d631d5871987",
+        "565f773d-5aae-54fd-ad75-4a0f1c196a01"
+      ],
+      "html": {
+        "repository_path": "content/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-1.png",
+          "public_path": "/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-1.png",
+          "source_page": 3,
+          "role": "decorative section illustration",
+          "alt": "",
+          "caption": null,
+          "credit": null,
+          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The quill and inkwell retain their paper ground. A transparent edge excludes the adjacent printed heading. The page credit covers the photograph.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 19,
+            "crop_pixels": [
+              16,
+              24,
+              377,
+              769
+            ],
+            "output_dimensions": [
+              361,
+              745
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "png_encoding": "RGBA PNG with the original sRGB ICC profile (object 11). Only the margin adjoining printed type is masked.",
+            "clip_polygon_pixels": [
+              [
+                0,
+                0
+              ],
+              [
+                360,
+                0
+              ],
+              [
+                360,
+                200
+              ],
+              [
+                246,
+                474
+              ],
+              [
+                246,
+                744
+              ],
+              [
+                0,
+                744
+              ]
+            ]
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "RGBA PNG",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 2,
+          "repository_path": "public/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-2.png",
+          "public_path": "/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-2.png",
+          "source_page": 3,
+          "role": "author signature",
+          "alt": "David Miller’s signature.",
+          "caption": null,
+          "credit": null,
+          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The autograph is separate from the typed sign-off. The transparent lower edge omits adjacent type while preserving the descending pen stroke. The page credit covers the photograph.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 19,
+            "crop_pixels": [
+              1232,
+              2174,
+              1736,
+              2365
+            ],
+            "output_dimensions": [
+              504,
+              191
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "png_encoding": "RGBA PNG with the original sRGB ICC profile (object 11). Only the margin adjoining printed type is masked.",
+            "clip_polygon_pixels": [
+              [
+                0,
+                0
+              ],
+              [
+                503,
+                0
+              ],
+              [
+                503,
+                190
+              ],
+              [
+                297,
+                190
+              ],
+              [
+                285,
+                190
+              ],
+              [
+                281,
+                190
+              ],
+              [
+                281,
+                179
+              ],
+              [
+                279,
+                174
+              ],
+              [
+                0,
+                174
+              ]
+            ]
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "RGBA PNG",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 3,
+          "repository_path": "public/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-3.jpg",
+          "public_path": "/images/articles/0d9615c5-58f3-4d75-b5d2-9cc2b51aa099-3.jpg",
+          "source_page": 3,
+          "role": "closing photograph",
+          "alt": "Robin perched on a sloping branch.",
+          "caption": null,
+          "credit": "© Adobe Stock Images",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 3 has one flattened sRGB scan (object 19) and invisible text, with no recoverable separate artwork or overlay. The bird and branch are cropped below the signature and text. The pale transition at the left is part of the scan.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 19,
+            "crop_pixels": [
+              1216,
+              2448,
+              2584,
+              3294
+            ],
+            "output_dimensions": [
+              1368,
+              846
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "The editorial is outside the contents list. The handwritten signature and the typed closing are both present, followed by the robin photograph."
+      }
+    },
+    {
+      "id": "62e16879-c791-46d6-bddf-7c19b9ebba04",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 2,
+      "language": "en",
+      "title": "A Message from an Ass",
+      "subtitle": null,
+      "section": null,
+      "byline": {
+        "raw": "Lee Rufener\nAthens, Wisconsin",
+        "authors": [
+          {
+            "name": "Lee Rufener",
+            "location": "Athens, Wisconsin"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 4,
+        "end": 7
+      },
+      "categories": {
+        "primary": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
+        "additional": []
+      },
+      "topics": [
+        "e763b632-f673-547f-afb3-186d486db0cc",
+        "1404e2c2-852e-5d57-a2ac-dc54d2d91357"
+      ],
+      "html": {
+        "repository_path": "content/articles/62e16879-c791-46d6-bddf-7c19b9ebba04.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/62e16879-c791-46d6-bddf-7c19b9ebba04-1.jpg",
+          "public_path": "/images/articles/62e16879-c791-46d6-bddf-7c19b9ebba04-1.jpg",
+          "source_page": 5,
+          "role": "article photograph",
+          "alt": "A laden donkey on a rocky mountain trail.",
+          "caption": null,
+          "credit": "© Adobe Stock Images",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 5 has one flattened sRGB scan (object 27) and invisible text, with no recoverable separate artwork or overlay. The mountain scene excludes the inner binding, outer scan margins and foot of the page. The printed light and shadow are retained.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 27,
+            "crop_pixels": [
+              160,
+              16,
+              2528,
+              3250
+            ],
+            "output_dimensions": [
+              2368,
+              3234
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 2,
+          "repository_path": "public/images/articles/62e16879-c791-46d6-bddf-7c19b9ebba04-2.jpg",
+          "public_path": "/images/articles/62e16879-c791-46d6-bddf-7c19b9ebba04-2.jpg",
+          "source_page": 7,
+          "role": "closing photograph",
+          "alt": "The sun low behind a group of farm buildings and silos.",
+          "caption": null,
+          "credit": "© Photography by Laurel",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 7 has one flattened sRGB scan (object 35) and invisible text, with no recoverable separate artwork or overlay. The unobstructed landscape below the closing text excludes the folio and margins. Subtle shading at the binding remains in the scan.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 35,
+            "crop_pixels": [
+              16,
+              1712,
+              2344,
+              3080
+            ],
+            "output_dimensions": [
+              2328,
+              1368
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "The pack animal occupies page 5 between the text pages. Both page 6 pull quotes repeat body text and are represented once. The printed Scripture references and punctuation are retained."
+      }
+    },
+    {
+      "id": "7a6d72ef-1f51-4eb7-8f17-6038594c7b62",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 3,
+      "language": "en",
+      "title": "Reacting or Responding",
+      "subtitle": null,
+      "section": null,
+      "byline": {
+        "raw": "Loyal Martin\nPhiladelphia, NY",
+        "authors": [
+          {
+            "name": "Loyal Martin",
+            "location": "Philadelphia, NY"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 8,
+        "end": 9
+      },
+      "categories": {
+        "primary": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
+        "additional": []
+      },
+      "topics": [
+        "3639e3c0-6b3d-5723-b94a-6a1b62c91cf5",
+        "16a1b70b-b55c-55ae-a18e-9511dd9ef26f"
+      ],
+      "html": {
+        "repository_path": "content/articles/7a6d72ef-1f51-4eb7-8f17-6038594c7b62.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/7a6d72ef-1f51-4eb7-8f17-6038594c7b62-1.jpg",
+          "public_path": "/images/articles/7a6d72ef-1f51-4eb7-8f17-6038594c7b62-1.jpg",
+          "source_page": 8,
+          "role": "opening photograph",
+          "alt": "A tree covered in pink blossoms in a grassy field.",
+          "caption": null,
+          "credit": "© Brimming Focus Photography",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 8 has one flattened sRGB scan (object 39) and invisible text, with no recoverable separate artwork or overlay. The full-page photograph facing the article is cropped inside the page edges. Binding shade along the right is inseparable from the scan.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 39,
+            "crop_pixels": [
+              16,
+              112,
+              2428,
+              3194
+            ],
+            "output_dimensions": [
+              2412,
+              3082
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "The contents and heading place the text on page 9. The uncaptioned flowering tree on the facing page 8 is included as its opening photograph by context. This text differs from the earlier article with the same title and byline."
+      }
+    },
+    {
+      "id": "99fec5f4-ea85-41bf-88b3-505e8e15525a",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 4,
+      "language": "en",
+      "title": "God’s Design for Touch",
+      "subtitle": "A Biblical and Physiological Rationale for Hands-Off Courtship",
+      "section": "INSPIRATIONS FOR YOUTH",
+      "byline": {
+        "raw": "Clint Wolf\nHillsboro, Wisconsin",
+        "authors": [
+          {
+            "name": "Clint Wolf",
+            "location": "Hillsboro, Wisconsin"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 10,
+        "end": 13
+      },
+      "categories": {
+        "primary": "85b345ae-ce23-56a2-9249-2cfa79293657",
+        "additional": []
+      },
+      "topics": [
+        "efe9fa60-497a-580c-9aa2-c1aac7027cdf",
+        "f9835ab9-889a-5558-8ebe-d601e3b4cbcc"
+      ],
+      "html": {
+        "repository_path": "content/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-1.jpg",
+          "public_path": "/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-1.jpg",
+          "source_page": 10,
+          "role": "opening photograph",
+          "alt": "Two hands clasped against a softly blurred background.",
+          "caption": null,
+          "credit": "© Brimming Focus Photography",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 10 has one flattened sRGB scan (object 48) and invisible text, with no recoverable separate artwork or overlay. The wide photograph above the youth heading excludes the section label and title. Its soft background is retained.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 48,
+            "crop_pixels": [
+              16,
+              176,
+              2692,
+              923
+            ],
+            "output_dimensions": [
+              2676,
+              747
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 2,
+          "repository_path": "public/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-2.jpg",
+          "public_path": "/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-2.jpg",
+          "source_page": 12,
+          "role": "article photograph",
+          "alt": "A man and woman seen from behind, looking across a field.",
+          "caption": null,
+          "credit": "© Moment to Memory",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 12 has one flattened sRGB scan (object 56) and invisible text, with no recoverable separate artwork or overlay. The crop avoids the adjacent columns and footer. The pale transition at the right is baked into the photograph.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 56,
+            "crop_pixels": [
+              16,
+              1584,
+              1184,
+              2980
+            ],
+            "output_dimensions": [
+              1168,
+              1396
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 3,
+          "repository_path": "public/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-3.jpg",
+          "public_path": "/images/articles/99fec5f4-ea85-41bf-88b3-505e8e15525a-3.jpg",
+          "source_page": 13,
+          "role": "closing photograph",
+          "alt": "A white flower with pink veins beside a drooping bud.",
+          "caption": null,
+          "credit": "© Nathan Leinbach",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 13 has one flattened sRGB scan (object 60) and invisible text, with no recoverable separate artwork or overlay. The crop below the closing text preserves the bloom and bud. The light upper transition is part of the only raster.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 60,
+            "crop_pixels": [
+              128,
+              1216,
+              2564,
+              3354
+            ],
+            "output_dimensions": [
+              2436,
+              2138
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "The italic sermon note, seven internal headings, lists and closing text are retained. The photographs appear in reading order on pages 10, 12 and 13."
+      }
+    },
+    {
+      "id": "1e80175c-ff78-45e0-a0f7-e859f7cd63b3",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 6,
+      "language": "en",
+      "title": "CALEB AND ANGELA",
+      "subtitle": "A Heart for Jesus",
+      "section": "Children’s Corner",
+      "byline": {
+        "raw": "Sue Coblentz\nHolmesville, Ohio",
+        "authors": [
+          {
+            "name": "Sue Coblentz",
+            "location": "Holmesville, Ohio"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 18,
+        "end": 19
+      },
+      "categories": {
+        "primary": "78d8ed5b-bad4-58ae-ae10-a49f738e29d8",
+        "additional": []
+      },
+      "topics": [
+        "8027dd12-af78-5fb4-b5e2-dfad753ce6a4",
+        "1a6d8df1-7179-53c8-969e-274ba40d4d4f"
+      ],
+      "html": {
+        "repository_path": "content/articles/1e80175c-ff78-45e0-a0f7-e859f7cd63b3.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/1e80175c-ff78-45e0-a0f7-e859f7cd63b3-1.jpg",
+          "public_path": "/images/articles/1e80175c-ff78-45e0-a0f7-e859f7cd63b3-1.jpg",
+          "source_page": 18,
+          "role": "decorative section illustration",
+          "alt": "",
+          "caption": null,
+          "credit": null,
+          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 18 has one flattened sRGB scan (object 81) and invisible text, with no recoverable separate artwork or overlay. The open-book illustration retains its printed red and cream ground. The section label, title and byline are excluded.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 81,
+            "crop_pixels": [
+              176,
+              96,
+              1488,
+              648
+            ],
+            "output_dimensions": [
+              1312,
+              552
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 2,
+          "repository_path": "public/images/articles/1e80175c-ff78-45e0-a0f7-e859f7cd63b3-2.jpg",
+          "public_path": "/images/articles/1e80175c-ff78-45e0-a0f7-e859f7cd63b3-2.jpg",
+          "source_page": 19,
+          "role": "story photograph",
+          "alt": "Heart-shaped cookies with pink and white icing and sprinkles.",
+          "caption": null,
+          "credit": "© Adobe Stock Images",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 19 has one flattened sRGB scan (object 85) and invisible text, with no recoverable separate artwork or overlay. The lower field of cookies omits all story type and the footer. The pale printed edge is retained.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 85,
+            "crop_pixels": [
+              80,
+              2000,
+              2552,
+              3356
+            ],
+            "output_dimensions": [
+              2472,
+              1356
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "The contents identifies the story by its subtitle. The column illustration and cookie photograph are separate. The opening character descriptions recur in earlier stories."
+      }
+    },
+    {
+      "id": "c918db28-4fcf-48a9-8c46-6cf9854dc197",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 7,
+      "language": "en",
+      "title": "A Shoulder to Lean On",
+      "subtitle": null,
+      "section": "SISTER TO SISTER",
+      "byline": {
+        "raw": "Esther Good\nMyerstown, Pennsylvania",
+        "authors": [
+          {
+            "name": "Esther Good",
+            "location": "Myerstown, Pennsylvania"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 20,
+        "end": 22
+      },
+      "categories": {
+        "primary": "917c7782-d876-59a2-9959-e33a50d14cca",
+        "additional": [
+          "2929e2be-19ce-58e2-97aa-0ab40108e60a",
+          "ef4f5581-8e5a-5cf6-933e-ac68e8b55839"
+        ]
+      },
+      "topics": [
+        "4f9300ad-a83d-56c6-8aeb-2907c08f2c04",
+        "9aeecc23-2b8e-5b54-9b5f-6d6b71f294ba"
+      ],
+      "html": {
+        "repository_path": "content/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-1.jpg",
+          "public_path": "/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-1.jpg",
+          "source_page": 20,
+          "role": "opening photograph",
+          "alt": "Two adults hold a small child’s hands as they walk along a path.",
+          "caption": null,
+          "credit": "© Brimming Focus Photography",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 20 has one flattened sRGB scan (object 89) and invisible text, with no recoverable separate artwork or overlay. The unobstructed photograph is cropped below the introduction. The printed edge shading and soft upper transition cannot be separated.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 89,
+            "crop_pixels": [
+              16,
+              1088,
+              2536,
+              3374
+            ],
+            "output_dimensions": [
+              2520,
+              2286
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 2,
+          "repository_path": "public/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-2.jpg",
+          "public_path": "/images/articles/c918db28-4fcf-48a9-8c46-6cf9854dc197-2.jpg",
+          "source_page": 22,
+          "role": "article photograph",
+          "alt": "A child in a pink dress reaches for blossoms on a low branch.",
+          "caption": null,
+          "credit": "© Brimming Focus Photography",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 22 has one flattened sRGB scan (object 97) and invisible text, with no recoverable separate artwork or overlay. The crop isolates the photograph from the surrounding article columns and page furniture. The original shading is retained.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 97,
+            "crop_pixels": [
+              240,
+              1776,
+              1212,
+              2940
+            ],
+            "output_dimensions": [
+              972,
+              1164
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "The opening note identifies this as the motherhood follow-up to the previous issue’s marriage article. No part number is printed. The repeated Psalms pull quote is retained once in the body. The closing initials are preserved."
+      }
+    },
+    {
+      "id": "0c66909f-c0d0-4d8e-abb8-240dc2d03186",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 8,
+      "language": "en",
+      "title": "The Art Of Discipling",
+      "subtitle": null,
+      "section": null,
+      "byline": {
+        "raw": "Conrad Hollinger\nAlberta, Canada",
+        "authors": [
+          {
+            "name": "Conrad Hollinger",
+            "location": "Alberta, Canada"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 23,
+        "end": 25
+      },
+      "categories": {
+        "primary": "8d7646c9-072b-51ea-a1ef-cff3f7f50285",
+        "additional": [
+          "88107a5a-274e-53cd-a586-ff44f4ed67cc"
+        ]
+      },
+      "topics": [
+        "4f8e92de-9740-5a2b-8710-dc4584da68da",
+        "c31d253f-48f8-53a3-a511-66372a6a5ac8"
+      ],
+      "html": {
+        "repository_path": "content/articles/0c66909f-c0d0-4d8e-abb8-240dc2d03186.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/0c66909f-c0d0-4d8e-abb8-240dc2d03186-1.jpg",
+          "public_path": "/images/articles/0c66909f-c0d0-4d8e-abb8-240dc2d03186-1.jpg",
+          "source_page": 23,
+          "role": "article photograph",
+          "alt": "One burning candle held at an angle to the flame of another.",
+          "caption": null,
+          "credit": "© Adobe Stock Images",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 23 has one flattened sRGB scan (object 101) and invisible text, with no recoverable separate artwork or overlay. Both flames are retained below the article text. The crop omits the margins and footer. Faint paper show-through in the flame is inseparable.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 101,
+            "crop_pixels": [
+              192,
+              1568,
+              2412,
+              3116
+            ],
+            "output_dimensions": [
+              2220,
+              1548
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "Page 23 supplies the title. The contents lists “The Art of Disciplining”. The closing lines also appear as a pull quote on page 25 and are included once."
+      }
+    },
+    {
+      "id": "b5daab9b-c131-4b0c-9fe4-3f77bba81e8f",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 9,
+      "language": "en",
+      "title": "The Ministry of Silence",
+      "subtitle": null,
+      "section": "POEM",
+      "byline": {
+        "raw": "Author Unknown",
+        "authors": [
+          {
+            "name": "Author Unknown"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 26,
+        "end": 27
+      },
+      "categories": {
+        "primary": "14ce3df8-6bae-5930-b2c4-2ab582ee1ea1",
+        "additional": []
+      },
+      "topics": [
+        "3ed30fe2-3333-52d7-895c-5f10e3467caf",
+        "98831891-d3af-59bf-9c95-821ac504dd26"
+      ],
+      "html": {
+        "repository_path": "content/articles/b5daab9b-c131-4b0c-9fe4-3f77bba81e8f.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/b5daab9b-c131-4b0c-9fe4-3f77bba81e8f-1.jpg",
+          "public_path": "/images/articles/b5daab9b-c131-4b0c-9fe4-3f77bba81e8f-1.jpg",
+          "source_page": 27,
+          "role": "poem photograph",
+          "alt": "A seated figure silhouetted beside sunlit water.",
+          "caption": null,
+          "credit": "© Brimming Focus Photography",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 27 has one flattened sRGB scan (object 118) and invisible text, with no recoverable separate artwork or overlay. One photograph spans pages 26–27. The poem and corner rules are baked into the spread. The unobstructed page 27 crop retains the seated figure and reflected light, omitting the text-bearing left page and outer rules. The binding light remains.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 118,
+            "crop_pixels": [
+              16,
+              64,
+              2320,
+              3450
+            ],
+            "output_dimensions": [
+              2304,
+              3386
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "The epigraph and six five-line stanzas are on page 26. The single photograph spanning both pages is represented once before the first stanza. Page 27 has no additional poem text."
+      }
+    },
+    {
+      "id": "ddf09138-7955-4e31-b554-3ac14cb610e5",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 10,
+      "language": "en",
+      "title": "The Christian and His Emotions",
+      "subtitle": "Anger, Bitterness, & Rage",
+      "section": null,
+      "byline": {
+        "raw": "Steve Ebersole\nMyerstown, Pennsylvania",
+        "authors": [
+          {
+            "name": "Steve Ebersole",
+            "location": "Myerstown, Pennsylvania"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 28,
+        "end": 31
+      },
+      "categories": {
+        "primary": "1706ffa6-a4d1-5e68-af38-d56888d6a2a2",
+        "additional": [
+          "88107a5a-274e-53cd-a586-ff44f4ed67cc"
+        ]
+      },
+      "topics": [
+        "67713d66-ee88-59a8-987a-23109f8cc075"
+      ],
+      "series": {
+        "id": "4b2517b5-c766-4fb8-ac45-48e383020ebc",
+        "part": null,
+        "total_parts": null
+      },
+      "html": {
+        "repository_path": "content/articles/ddf09138-7955-4e31-b554-3ac14cb610e5.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/ddf09138-7955-4e31-b554-3ac14cb610e5-1.jpg",
+          "public_path": "/images/articles/ddf09138-7955-4e31-b554-3ac14cb610e5-1.jpg",
+          "source_page": 28,
+          "role": "article photograph",
+          "alt": "A pink and white blossom resting on smooth dark stones.",
+          "caption": null,
+          "credit": "© Adobe Stock Images",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 28 has one flattened sRGB scan (object 122) and invisible text, with no recoverable separate artwork or overlay. The lower photograph omits the lesson text and page furniture. The faint band of binding light on the right is part of the scan.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 122,
+            "crop_pixels": [
+              0,
+              2080,
+              2452,
+              3386
+            ],
+            "output_dimensions": [
+              2452,
+              1306
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 2,
+          "repository_path": "public/images/articles/ddf09138-7955-4e31-b554-3ac14cb610e5-2.jpg",
+          "public_path": "/images/articles/ddf09138-7955-4e31-b554-3ac14cb610e5-2.jpg",
+          "source_page": 31,
+          "role": "closing photograph",
+          "alt": "Small blue-violet flowers among green leaves.",
+          "caption": null,
+          "credit": "© Photography by Laurel",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 31 has one flattened sRGB scan (object 134) and invisible text, with no recoverable separate artwork or overlay. The flowers below the closing text retain a slight printed fade at the top. The crop excludes type and the footer.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 134,
+            "crop_pixels": [
+              240,
+              2160,
+              2660,
+              3496
+            ],
+            "output_dimensions": [
+              2420,
+              1336
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "This lesson continues the earlier series. The plural article title is printed here. No part or total is stated. The lesson headings, twelve discussion questions, subordinate items and application are retained."
+      }
+    },
+    {
+      "id": "5be8968d-0d5e-4b2f-a533-6f4d3d566c09",
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 11,
+      "language": "en",
+      "title": "Come We That Love The Lord",
+      "subtitle": null,
+      "section": "HYMN HISTORY",
+      "byline": {
+        "raw": "Joel A. Hostetler\nCoshocton, Ohio",
+        "authors": [
+          {
+            "name": "Joel A. Hostetler",
+            "location": "Coshocton, Ohio"
+          }
+        ]
+      },
+      "source_pages": {
+        "start": 32,
+        "end": 35
+      },
+      "categories": {
+        "primary": "88107a5a-274e-53cd-a586-ff44f4ed67cc",
+        "additional": []
+      },
+      "topics": [
+        "a90cf148-a3d8-5e37-82fc-f56d05f17fbc",
+        "a10c92ad-c7aa-5bb3-b3ad-9d419ad43fff",
+        "85cb5d71-76ce-501c-ac9b-6e8263d78ccf"
+      ],
+      "html": {
+        "repository_path": "content/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09.html"
+      },
+      "images": [
+        {
+          "sequence": 1,
+          "repository_path": "public/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-1.jpg",
+          "public_path": "/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-1.jpg",
+          "source_page": 33,
+          "role": "portrait",
+          "alt": "Portrait of Isaac Watts.",
+          "caption": "Isaac Watts 1674-1748",
+          "credit": null,
+          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 33 has one flattened sRGB scan (object 143) and invisible text, with no recoverable separate artwork or overlay. The name within the portrait is intrinsic to the only raster. The separate caption below is recorded as text.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 143,
+            "crop_pixels": [
+              224,
+              1600,
+              1024,
+              2496
+            ],
+            "output_dimensions": [
+              800,
+              896
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 2,
+          "repository_path": "public/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-2.jpg",
+          "public_path": "/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-2.jpg",
+          "source_page": 34,
+          "role": "portrait",
+          "alt": "Portrait of Robert Lowry.",
+          "caption": "Robert Lowry 1826- 1899",
+          "credit": null,
+          "rights_note": "No individual creator credit is printed. No separate licence is stated. PDF page 34 has one flattened sRGB scan (object 147) and invisible text, with no recoverable separate artwork or overlay. The separate caption and adjacent biography are omitted from the crop. The page-level photography credit does not identify the portrait creator.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 147,
+            "crop_pixels": [
+              1808,
+              128,
+              2448,
+              1100
+            ],
+            "output_dimensions": [
+              640,
+              972
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 3,
+          "repository_path": "public/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-3.jpg",
+          "public_path": "/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-3.jpg",
+          "source_page": 34,
+          "role": "closing photograph",
+          "alt": "A long-legged bird standing over eggs in a nest among reeds.",
+          "caption": null,
+          "credit": "© Brimming Focus Photography",
+          "rights_note": "The masthead credits the photograph by page. No separate licence is stated. PDF page 34 has one flattened sRGB scan (object 147) and invisible text, with no recoverable separate artwork or overlay. The crop below the biography excludes the article text and margins. Page 34 also has a portrait. The masthead lists the page without specifying which image it credits.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 147,
+            "crop_pixels": [
+              48,
+              2464,
+              2712,
+              3550
+            ],
+            "output_dimensions": [
+              2664,
+              1086
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        },
+        {
+          "sequence": 4,
+          "repository_path": "public/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-4.jpg",
+          "public_path": "/images/articles/5be8968d-0d5e-4b2f-a533-6f4d3d566c09-4.jpg",
+          "source_page": 35,
+          "role": "hymn score",
+          "alt": "Sheet music for “Come, We That Love the Lord” with four verses and a refrain.",
+          "caption": null,
+          "credit": "Isaac Watts, 1707\nRobert Lowry, 1867",
+          "rights_note": "The score names the writer and composer. No separate licence is stated. PDF page 35 has one flattened sRGB scan (object 151) and invisible text, with no recoverable separate artwork or overlay. The complete printed music block retains its CALL TO WORSHIP heading, Scripture, title, tune, credits, words and five staff systems. Only surrounding margins are removed. The credits are those printed with the music.",
+          "transformation": {
+            "method": "native crop of the scanned page, with no resampling or retouching",
+            "source_object": 151,
+            "crop_pixels": [
+              208,
+              48,
+              2432,
+              3520
+            ],
+            "output_dimensions": [
+              2224,
+              3472
+            ],
+            "rotation_degrees": 0,
+            "flip": null,
+            "color_encoding": "sRGB",
+            "jpeg_encoding": "Baseline RGB JPEG with the original sRGB ICC profile (object 11) and 300 dpi JFIF density."
+          },
+          "verification": {
+            "complete_decoders": [
+              "Pillow",
+              "FFmpeg"
+            ],
+            "complete_decode": "passed_without_warnings",
+            "color_space": "sRGB",
+            "container": "baseline JPEG with nonzero density and EOI at EOF",
+            "visual_against_pdf": "verified_by_ai",
+            "overlay_audit": "verified_by_ai",
+            "browser_compatible_renderer": "Skia Canvas (@napi-rs/canvas)"
+          }
+        }
+      ],
+      "rights": {
+        "status": "eligible",
+        "article_specific_permission_notice_detected": false
+      },
+      "verification": {
+        "text_against_pdf": "verified_by_ai",
+        "formatting_against_pdf": "verified_by_ai",
+        "images_against_pdf": "verified_by_ai",
+        "inventory_note": "The hymn history includes ten numbered stanzas and Lowry’s chorus. Both printed portrait captions are preserved separately. The distinct score on the last page is reproduced once with all five systems."
+      }
     }
   ],
   "skipped": [
@@ -99081,6 +100467,23 @@
       "reason": "Article-specific reprint-permission notice. Entire article and its associated illustration excluded.",
       "detected_notices": [
         "Reprinted by permission from:"
+      ],
+      "html_exported": false,
+      "images_exported": false
+    },
+    {
+      "issue_id": "e9f346ca-e231-4991-904f-77f028c7dd70",
+      "sequence": 5,
+      "title": "The Assurance of Salvation",
+      "byline": "Harold S. Martin",
+      "source_pages": {
+        "start": 14,
+        "end": 17
+      },
+      "reason": "Article-specific permission requirement from Bible Helps. Entire article and associated images excluded.",
+      "detected_notices": [
+        "Used by permission of Bible Helps.",
+        "Please do not reprint without permission of Bible Helps. (see end of article)"
       ],
       "html_exported": false,
       "images_exported": false
